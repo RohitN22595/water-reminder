@@ -6,7 +6,7 @@
 
 Walks in from the screen edge · Asks in a speech bubble · One click to log a glass · Walks off again
 
-[Watch the demo](#demo) · [Get started](#quick-start) · [Use your own character](#use-your-own-character) · [Rohit and CodeSmash](#rohit-and-codesmash) · [License](#license)
+[Watch the demo](#demo) · [Get started](#quick-start) · [Use your own character](#use-your-own-character) · [More projects](https://codesmash.in/projects) · [Rohit and CodeSmash](#rohit-and-codesmash) · [License](#license)
 
 </div>
 
@@ -144,8 +144,11 @@ water-remainder/
 
 Water Buddy is a project by **Rohit N**, a developer from **IIT Guwahati**. [Rohit on GitHub](https://github.com/RohitN22595)
 
+**Want more projects like this?** Get them at [codesmash.in/projects](https://codesmash.in/projects).
+
 | Product | Explore |
 | --- | --- |
+| **CodeSmash Projects** | More projects like Water Buddy, ready to download and build on. [See all projects](https://codesmash.in/projects) |
 | **CodeSmash Marketplace** | Ready-to-use software packages and templates like this one, including the 2D Animation Videos Kit and the 2027 Habit Tracker for Google Sheets. [Browse the marketplace](https://codesmash.in/marketplace) |
 | **CodeSmash** | A coding platform for DSA practice and interview preparation, with problem sets, quizzes, mock online assessments and coding battles. [Visit CodeSmash](https://codesmash.in/) |
 | **Focus Desk** | A Windows webcam study dashboard with eye tracking and phone detection. [View on GitHub](https://github.com/RohitN22595/Start-Focus-Desk) |
