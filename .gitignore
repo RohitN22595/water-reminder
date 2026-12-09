@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated at runtime
+frames/
+stats.json
+
+# Local reference material (not part of the project)
+*.mp4
